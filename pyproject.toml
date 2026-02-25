@@ -1,0 +1,27 @@
+[project]
+name = "acoustic-momentum"
+version = "0.1.0"
+description = "Crowd acoustic momentum detection for in-play sports betting signals"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "torchaudio>=2.0",
+    "librosa>=0.10",
+    "soundfile>=0.12",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+    "streamlit>=1.28",
+    "plotly>=5.0",
+    "statsbombpy>=1.0",
+    "yt-dlp>=2024.0",
+    "click>=8.0",
+    "rich>=13.0",
+    "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.ruff]
+line-length = 100

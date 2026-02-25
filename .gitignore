@@ -1,0 +1,23 @@
+# Data (too large for git)
+data/raw/
+data/processed/
+
+# Demo screen recording (16MB)
+demo_screenshots/demo-shots.mov
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.mypy_cache/
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
